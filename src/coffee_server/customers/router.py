@@ -1,7 +1,7 @@
 from fastapi import APIRouter, HTTPException, status
 
-from coffee_server.customers.schema import Customer, UpdateCustomer
-from coffee_server.customers.models import customers
+from src.coffee_server.customers.schema import Customer, UpdateCustomer
+from src.coffee_server.customers.models import customers
 router = APIRouter(prefix="/customer", tags=["customers"])
 
 
